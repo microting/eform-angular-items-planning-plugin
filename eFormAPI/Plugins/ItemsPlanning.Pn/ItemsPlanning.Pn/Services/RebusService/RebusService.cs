@@ -61,7 +61,6 @@ namespace ItemsPlanning.Pn.Services.RebusService
             var rabbitMqUser = core.GetSdkSetting(Settings.rabbitMqUser).GetAwaiter().GetResult();
             Console.WriteLine($"rabbitMqUser: {rabbitMqUser}");
             var rabbitMqPassword = core.GetSdkSetting(Settings.rabbitMqPassword).GetAwaiter().GetResult();
-            Console.WriteLine($"rabbitMqPassword: {rabbitMqPassword}");
 
             _container = new WindsorContainer();
             _container.Install(
